@@ -1,2 +1,2 @@
 # MySQL-GroupBy-Having-Exercise
-MySQL practice project containing 12 GROUP BY and HAVING SQL questions with solutions.
+MySQL practice project containing GROUP BY and HAVING SQL questions with solutions.
